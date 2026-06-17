@@ -1,0 +1,8 @@
+[build]
+	publish = "."
+
+# Ensure the Discord verification file is served as plain text
+[[headers]]
+	for = "/.well-known/discord"
+	[headers.values]
+		Content-Type = "text/plain; charset=utf-8"
